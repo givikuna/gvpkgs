@@ -1,0 +1,54 @@
+name: Build gvpkgs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pkgs/**"
+      - "lib/**"
+      - "flake.nix"
+      - "flake.lock"
+      - ".github/workflows/build-gvpkgs.yml"
+      - ".github/scripts/**"
+  pull_request:
+    paths:
+      - "pkgs/**"
+      - "lib/**"
+      - "flake.nix"
+      - "flake.lock"
+      - ".github/workflows/build-gvpkgs.yml"
+      - ".github/scripts/**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build gvpkgs (${{ matrix.system }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            system: x86_64-linux
+          - os: macos-14
+            system: aarch64-darwin
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Nix
+        uses: cachix/install-nix-action@v30
+        with:
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+            accept-flake-config = true
+
+      - name: Discover packages under pkgs/
+        id: discover
+        run: bash .github/scripts/discover-pkgs.sh
+
+      - name: Build each package
+        env:
+          SYSTEM: ${{ matrix.system }}
+          PACKAGES: ${{ steps.discover.outputs.packages }}
+        run: bash .github/scripts/build-pkgs.sh

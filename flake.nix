@@ -49,7 +49,7 @@
         {
           default = pkgs.mkShell {
             packages = [
-              (mkScript "gvpkgs-build" "scripts/gvpkgs-build.elv")
+              (mkScript "gvpkgs-build" "scripts/gvpkgs-build.nu")
               (mkScript "gvpkgs-check-build" "scripts/gvpkgs-check-build.elv")
               (mkScript "gvpkgs-check" "scripts/gvpkgs-check.elv")
               (mkScript "gvpkgs-run" "scripts/gvpkgs-run.elv")

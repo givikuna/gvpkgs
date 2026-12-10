@@ -1,3 +1,5 @@
+#!/usr/bin/env elvish
+
 use os
 use path
 

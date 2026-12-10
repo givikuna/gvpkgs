@@ -13,6 +13,10 @@ As such, please read the documentation for each package (in the README) on which
 
 Generally, it is recommended to wait until packages are merged into `Nixpkgs` to use them, rather than relying on `gvpkgs`.
 
+It is also important to clarify that `gvpkgs` relies upon `nixpkgs`, and uses various things from `nixpkgs`.
+
+It is just another package repository you can use if you want to have the extra packages offered by `gvpkgs`, not a full replacement for `nixpkgs`.
+
 ## Usage
 
 Add `gvpkgs` to your flake inputs:
@@ -68,11 +72,12 @@ nix run github:givikuna/gvpkgs#rust-analyzer
 
 | Package         | Description                                                                                               | Status  |
 | --------------- | --------------------------------------------------------------------------------------------------------- | ------- |
-| `fregec`        | Compiler for [Frege](https://github.com/Frege/frege), a Haskell-like pure functional language for the JVM | Stable  |
+| `fregec`        | Compiler for [Frege](https://github.com/Frege/frege), a Haskell-like pure functional language for the JVM | Testing |
 | `moonscript`    | [MoonScript](https://moonscript.org/), a dynamic scripting language that compiles to Lua                  | Stable  |
 | `rust-analyzer` | [rust-analyzer](https://rust-analyzer.github.io/), Rust language server                                   | Stable  |
 | `ballerina`     | [ballerina](https://ballerina.io/), the programming language compiler, latest version.                    | Testing |
-| `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Stable  |
+| `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Testing |
+| `tl`            | [Teal](https://teal-language.org/), the programming language                                              | Testing |
 
 ## Nixpkgs Staging (Tests Only)
 

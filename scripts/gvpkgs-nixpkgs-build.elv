@@ -1,3 +1,5 @@
+#!/usr/bin/env elvish
+
 fn usage {
     echo 'Usage: gvpkgs-nixpkgs-build <attr> [nix-build-args...]
 

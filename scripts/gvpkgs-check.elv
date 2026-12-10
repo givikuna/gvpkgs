@@ -1,3 +1,5 @@
+#!/usr/bin/env elvish
+
 fn usage {
     echo 'Usage: gvpkgs-check [nix-flake-check-args...]
 

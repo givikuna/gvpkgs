@@ -1,3 +1,5 @@
+#!/usr/bin/env elvish
+
 use str
 
 var default-system = x86_64-linux
