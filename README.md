@@ -78,7 +78,7 @@ nix run github:givikuna/gvpkgs#rust-analyzer
 | `ballerina`     | [ballerina](https://ballerina.io/), the programming language compiler, latest version.                    | Testing |
 | `tl`            | [Teal](https://teal-language.org/), the programming language                                              | Stable  |
 | `cedille`       | [Cedille](https://cedille.github.io/), the programming language                                           | Testing |
-| `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Broken  |
+| `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Testing |
 
 ## Nixpkgs Staging (Tests Only)
 
