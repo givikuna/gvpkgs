@@ -30,7 +30,7 @@ jobs:
         include:
           - os: ubuntu-latest
             system: x86_64-linux
-          - os: macos-14
+          - os: macos-latest
             system: aarch64-darwin
 
     steps:

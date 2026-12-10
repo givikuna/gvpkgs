@@ -79,6 +79,8 @@ nix run github:givikuna/gvpkgs#rust-analyzer
 | `tl`            | [Teal](https://teal-language.org/), the programming language                                              | Stable  |
 | `cedille`       | [Cedille](https://cedille.github.io/), the programming language                                           | Testing |
 | `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Testing |
+| `egison`        | The [Egison](https://www.egison.org/) programming language                                                | Stable  |
+| `cookcli`       | [Cooklang](https://cooklang.org/), a recipe markup language and its tooling                               | Testing |
 
 ## Nixpkgs Staging (Tests Only)
 
