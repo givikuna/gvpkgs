@@ -76,8 +76,9 @@ nix run github:givikuna/gvpkgs#rust-analyzer
 | `moonscript`    | [MoonScript](https://moonscript.org/), a dynamic scripting language that compiles to Lua                  | Stable  |
 | `rust-analyzer` | [rust-analyzer](https://rust-analyzer.github.io/), Rust language server                                   | Stable  |
 | `ballerina`     | [ballerina](https://ballerina.io/), the programming language compiler, latest version.                    | Testing |
-| `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Testing |
-| `tl`            | [Teal](https://teal-language.org/), the programming language                                              | Testing |
+| `tl`            | [Teal](https://teal-language.org/), the programming language                                              | Stable  |
+| `cedille`       | [Cedille](https://cedille.github.io/), the programming language                                           | Testing |
+| `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Broken  |
 
 ## Nixpkgs Staging (Tests Only)
 

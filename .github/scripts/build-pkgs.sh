@@ -8,6 +8,10 @@ set -uo pipefail
 failed=()
 while IFS= read -r pkg; do
   [ -z "$pkg" ] && continue
+  if [ "$(nix eval --json ".#$pkg.meta.available" 2>/dev/null || echo true)" = "false" ]; then
+    echo "::notice::⊘ skipping $pkg (unsupported on $SYSTEM)"
+    continue
+  fi
   echo "::group::gvpkgs-build $pkg ($SYSTEM)"
   if nix build --no-link -L ".#$pkg"; then
     echo "::notice::✓ $pkg built"

@@ -1,4 +1,13 @@
+# editors
 .vscode
+
+# devbox
 .direnv
+.devenv
+
+# compiled
 result
-aigest-output.xml
+
+# ingest
+aigest-*.xml
+repomix-*.xml

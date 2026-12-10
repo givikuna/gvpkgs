@@ -1,6 +1,7 @@
 {
   nixpkgs,
   fenix,
+  nixpkgs-20-03,
   system,
 }:
 
@@ -19,7 +20,12 @@ let
   callPackage = customLib.callPackageWith (
     pkgs
     // {
-      inherit fenix nixpkgs system;
+      inherit
+        fenix
+        nixpkgs
+        system
+        nixpkgs-20-03
+        ;
       lib = customLib;
     }
   );

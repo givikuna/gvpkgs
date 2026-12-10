@@ -2,11 +2,16 @@
   description = "gvpkgs: Unstable Packages Repository";
 
   inputs = {
+    # package repositories
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+
+    nixpkgs-20-03.url = "github:nixos/nixpkgs/nixos-20.03";
+    nixpkgs-20-03.flake = false;
 
     fenix.url = "github:nix-community/fenix";
     fenix.inputs.nixpkgs.follows = "nixpkgs";
 
+    # helpers
     mk-script.url = "github:givikuna/nix-mkScript";
   };
 
@@ -16,6 +21,7 @@
       nixpkgs,
       fenix,
       mk-script,
+      nixpkgs-20-03,
     }:
     let
       supportedSystems = [
@@ -29,7 +35,12 @@
       packages = forAllSystems (
         system:
         import ./pkgs {
-          inherit nixpkgs fenix system;
+          inherit
+            nixpkgs
+            fenix
+            system
+            nixpkgs-20-03
+            ;
         }
       );
 
