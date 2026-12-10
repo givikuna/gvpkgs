@@ -79,6 +79,7 @@ nix run github:givikuna/gvpkgs#rust-analyzer
 | `tl`            | [Teal](https://teal-language.org/), the programming language                                              | Stable  |
 | `cedille`       | [Cedille](https://cedille.github.io/), the programming language                                           | Testing |
 | `livescript`    | [livescript](https://livescript.net/), livescript compiler, latest version.                               | Testing |
+| `ede`           | [ede](https://github.com/brendanhay/ede), the templating language                                         | Testing |
 
 ## Nixpkgs Staging (Tests Only)
 
