@@ -115,5 +115,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
     maintainers = with lib.maintainers; [ givikuna ];
     mainProgram = "cook";
     platforms = lib.platforms.unix;
+    stability = "testing";
   };
 })

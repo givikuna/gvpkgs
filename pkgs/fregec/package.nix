@@ -106,5 +106,6 @@ stdenv.mkDerivation (finalAttrs: {
     maintainers = with lib.maintainers; [ givikuna ];
     mainProgram = "fregec";
     platforms = jdk11_headless.meta.platforms;
+    stability = "testing";
   };
 })

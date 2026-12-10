@@ -58,5 +58,6 @@ stdenv.mkDerivation (finalAttrs: {
     maintainers = with lib.maintainers; [ givikuna ];
     platforms = openjdk.meta.platforms;
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
+    stability = "testing";
   };
 })

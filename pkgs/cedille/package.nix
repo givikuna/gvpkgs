@@ -201,6 +201,7 @@ let
       maintainers = with lib.maintainers; [ givikuna ];
       mainProgram = "cedille";
       platforms = supportedSystems;
+      stability = "testing";
     };
   };
 in

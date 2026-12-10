@@ -75,5 +75,6 @@ buildNpmPackage {
     maintainers = with lib.maintainers; [ givikuna ];
     mainProgram = "lsc";
     platforms = lib.platforms.unix;
+    stability = "testing";
   };
 }

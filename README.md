@@ -82,6 +82,23 @@ nix run github:givikuna/gvpkgs#rust-analyzer
 | `egison`        | The [Egison](https://www.egison.org/) programming language                                                | Stable  |
 | `cookcli`       | [Cooklang](https://cooklang.org/), a recipe markup language and its tooling                               | Testing |
 
+### Stability Tags
+
+Every package declares its stability in `meta.stability`, one of:
+
+| Tag       | Meaning                   | Standard CI |
+| --------- | ------------------------- | ----------- |
+| `stable`  | Works, safe to use.       | ignored     |
+| `testing` | Under active development. | **built**   |
+| `broken`  | Known not to build.       | ignored     |
+
+The **Build gvpkgs** workflow (push / PR) only builds packages whose
+`meta.stability` is `testing`. Everything else is skipped.
+
+To run a full test across _all_ packages (broken failures tolerated), use the **Full gvpkgs testing (manual)** workflow via `workflow_dispatch`.
+
+It defaults to `scope: all` and can be narrowed to `all-but-broken`, `testing`, or `stable`.
+
 ## Nixpkgs Staging (Tests Only)
 
 Upstream-bound packages structured to mirror real `nixpkgs` (`pkgs/by-name` + `maintainers/maintainer-list.nix`).

@@ -45,6 +45,8 @@ jobs:
 
       - name: Discover packages under pkgs/
         id: discover
+        env:
+          STABILITY_FILTER: testing
         run: bash .github/scripts/discover-pkgs.sh
 
       - name: Build each package
